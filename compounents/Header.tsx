@@ -23,10 +23,6 @@ const Header = () => {
                     })}> Home </Link>
 
                     <p>Search Modal</p>
-
-                    <Link href={'/coins'} className={cn('nav-link', {
-                        'is-active': pathname === '/coins'
-                    })}>All Coins</Link>
                 </nav>
             </div>
         </header>
